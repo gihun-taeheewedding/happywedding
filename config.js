@@ -14,7 +14,7 @@
 
 const CONFIG = {
   // ── 초대장 열기 ──
-  useCurtain: false,  // 초대장 열기 화면 사용 여부 (true: 사용, false: 바로 본문 표시)
+  useCurtain: 
 
   // ── 메인 (히어로) ──
   groom: {
@@ -39,7 +39,7 @@ const CONFIG = {
     date: "2027-02-13",
     time: "17:00",
     venue: "라온제나 강남점",
-    hall: "플로렌스홀 8층",
+    hall: "플로렌스 홀 8층",
     address: "서울특별시 강남구 학동로 47길 5 (논현2동 117-7)",
     tel: "02-3447-1133",
     mapLinks: {
@@ -66,11 +66,13 @@ const CONFIG = {
   // ── 마음 전하실 곳 ──
   accounts: {
     groom: [
-      { role: "신랑", name: "강기훈", bank: "우리은행", number: "1002-361-537043" },
-      
+      { role: "신랑", name: "강기훈", bank: "우리은행", number: "1002361537043" },
+      { role: "신랑 아버지", name: "강태희", bank: "기업은행", number: "31711373504011" },
+      { role: "신랑 어머니", name: "박순열", bank: "우리은행", number: "37181007938607" }
     ],
     bride: [
-      { role: "신부", name: "이태희", bank: "국민은행", number: "568301-04-181941" },
+      { role: "신부", name: "이태희", bank: "국민은행", number: "56830104181941" },
+      { role: "신부 부모님", name: "강영순", bank: "국민은행", number: "42790101075241" }
     ]
   },
 
