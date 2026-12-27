@@ -14,7 +14,7 @@
 
 const CONFIG = {
   // ── 초대장 열기 ──
-  useCurtain: 
+  useCurtain: false,  // 초대장 열기 화면 사용 여부 (true: 사용, false: 바로 본문 표시)
 
   // ── 메인 (히어로) ──
   groom: {
@@ -39,7 +39,7 @@ const CONFIG = {
     date: "2027-02-13",
     time: "17:00",
     venue: "라온제나 강남점",
-    hall: "플로렌스 홀 8층",
+    hall: "플로렌스홀 8층",
     address: "서울특별시 강남구 학동로 47길 5 (논현2동 117-7)",
     tel: "02-3447-1133",
     mapLinks: {
